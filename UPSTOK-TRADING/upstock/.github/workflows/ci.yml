@@ -1,6 +1,4 @@
-
 name: CI - Code Quality and Security Scan
-
 on:
   push:
     branches:
